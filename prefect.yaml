@@ -1,0 +1,4 @@
+name: Prefect-Snowflake-ETL
+prefect-version: 3.6.2
+
+deployments: []
